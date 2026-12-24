@@ -357,8 +357,8 @@ class SettingsPage extends StatelessWidget {
                     <p>Pengujian dilakukan dengan menghentikan lalu menjalankan ulang aplikasi (plugin baru), mengaktifkan mode gelap dan tampilan grid di halaman Pengaturan sehingga tampilan berubah seketika, kemudian menutup aplikasi sepenuhnya dari <em>Recent apps</em> dan membukanya kembali. Mode gelap dan grid tetap aktif, sedangkan favorit masih hilang karena baru diselesaikan pada Bagian B.</p>
                     <p><strong>Checkpoint 1:</strong> halaman Pengaturan, dan Home dalam mode gelap dengan tampilan grid setelah aplikasi dibuka ulang. Footer NIM dan nama terlihat pada setiap screenshot.</p>
                     <div class="img-placeholder">
-                        <img src="./ss/9/checkpoint1-1.png" alt="Screenshot Checkpoint 1 halaman Pengaturan">
-                        <img src="./ss/9/checkpoint1-2.png" alt="Screenshot Checkpoint 1 Home mode gelap dan grid setelah dibuka ulang">
+                        <img src="./ss/9/1-1.jpeg" alt="Screenshot Checkpoint 1 halaman Pengaturan">
+                        <img src="./ss/9/1-2.jpeg" alt="Screenshot Checkpoint 1 Home mode gelap dan grid setelah dibuka ulang">
                     </div>
                 </div>
 
@@ -643,8 +643,8 @@ ChangeNotifierProvider.value(value: favorites),</code></pre>
                     <p>Pengujian dilakukan dengan menandai tiga resep sebagai favorit sehingga badge menampilkan 3, menutup aplikasi sepenuhnya dari <em>Recent apps</em>, lalu membukanya kembali. Ketiga resep tetap bertanda favorit dan badge tetap 3. Selanjutnya satu resep dihapus dari halaman Favorit, dan setelah aplikasi dibuka ulang tinggal dua favorit.</p>
                     <p><strong>Checkpoint 2:</strong> Home setelah aplikasi dibuka ulang (ikon hati dan badge masih ada) dan halaman Favorit, dengan minimal dua favorit dibiarkan tersimpan untuk Bagian C. Footer NIM dan nama terlihat pada setiap screenshot.</p>
                     <div class="img-placeholder">
-                        <img src="./ss/9/checkpoint2-1.png" alt="Screenshot Checkpoint 2 Home setelah dibuka ulang">
-                        <img src="./ss/9/checkpoint2-2.png" alt="Screenshot Checkpoint 2 halaman Favorit">
+                        <img src="./ss/9/2-1.jpeg" alt="Screenshot Checkpoint 2 Home setelah dibuka ulang">
+                        <img src="./ss/9/2-2.jpeg" alt="Screenshot Checkpoint 2 halaman Favorit">
                     </div>
                 </div>
 
@@ -958,11 +958,10 @@ class _NoteDialogState extends State&lt;_NoteDialog&gt; {
 }</code></pre>
                     </div>
                     <p>Pengujian migrasi dilakukan <strong>tanpa uninstall</strong>: aplikasi dihentikan lalu dijalankan ulang agar database dibuka dengan versi 2. Favorit dari Bagian B masih ada dengan subtitle <em>"Belum ada catatan"</em>, yang berarti <code>onUpgrade</code> berhasil menambah kolom tanpa menghapus data. Selanjutnya catatan <em>"Kurangi garam"</em> ditulis lalu disimpan, dan setelah aplikasi dibuka ulang catatan tetap ada.</p>
-                    <p><strong>Checkpoint 3:</strong> halaman Favorit setelah migrasi (favorit lama masih ada), dialog catatan, dan halaman Favorit berisi catatan setelah aplikasi dibuka ulang. Footer NIM dan nama terlihat pada setiap screenshot.</p>
+                    <p><strong>Checkpoint 3:</strong> halaman Favorit setelah migrasi (favorit lama masih ada) dan halaman Favorit yang menampilkan catatan tersimpan. Footer NIM dan nama terlihat pada setiap screenshot.</p>
                     <div class="img-placeholder">
-                        <img src="./ss/9/checkpoint3-1.png" alt="Screenshot Checkpoint 3 Favorit setelah migrasi">
-                        <img src="./ss/9/checkpoint3-2.png" alt="Screenshot Checkpoint 3 dialog catatan">
-                        <img src="./ss/9/checkpoint3-3.png" alt="Screenshot Checkpoint 3 Favorit berisi catatan setelah dibuka ulang">
+                        <img src="./ss/9/3-1.jpeg" alt="Screenshot Checkpoint 3 Favorit setelah migrasi">
+                        <img src="./ss/9/3-2.jpeg" alt="Screenshot Checkpoint 3 Favorit berisi catatan">
                     </div>
                 </div>
 
@@ -1400,9 +1399,8 @@ void main() {
                         </div>
 <pre class="code-window-body"><code>flutter test</code></pre>
                     </div>
-                    <p><strong>Output flutter test:</strong></p>
                     <div class="img-placeholder">
-                        <img src="./ss/9/flutter-test.png" alt="Screenshot output flutter test">
+                        <img src="./ss/9/7-1.png" alt="Screenshot output flutter test dengan 15 tes lulus">
                     </div>
                 </div>
             </section>
@@ -1614,9 +1612,9 @@ return Scaffold(
 );</code></pre>
                     </div>
                     <div class="img-placeholder">
-                        <img src="./ss/9/latihan1-1.png" alt="Screenshot Latihan 1 menu urutan">
-                        <img src="./ss/9/latihan1-2.png" alt="Screenshot Latihan 1 urutan nama A-Z">
-                        <img src="./ss/9/latihan1-3.png" alt="Screenshot Latihan 1 urutan tetap setelah dibuka ulang">
+                        <img src="./ss/9/4-1.jpeg" alt="Screenshot Latihan 1 menu urutan">
+                        <img src="./ss/9/4-2.jpeg" alt="Screenshot Latihan 1 urutan nama A-Z">
+                        <img src="./ss/9/4-3.jpeg" alt="Screenshot Latihan 1 tampilan kedua dengan urutan nama A-Z">
                     </div>
                 </div>
             </section>
@@ -1756,9 +1754,10 @@ class SettingsPage extends StatelessWidget {
 }</code></pre>
                     </div>
                     <div class="img-placeholder">
-                        <img src="./ss/9/latihan2-1.png" alt="Screenshot Latihan 2 jumlah favorit di Pengaturan">
-                        <img src="./ss/9/latihan2-2.png" alt="Screenshot Latihan 2 dialog konfirmasi">
-                        <img src="./ss/9/latihan2-3.png" alt="Screenshot Latihan 2 SnackBar dan baris nonaktif">
+                        <img src="./ss/9/5-1.jpeg" alt="Screenshot Latihan 2 jumlah favorit di Pengaturan">
+                        <img src="./ss/9/5-2.jpeg" alt="Screenshot Latihan 2 dialog konfirmasi">
+                        <img src="./ss/9/5-3.jpeg" alt="Screenshot Latihan 2 SnackBar dan baris nonaktif">
+                        <img src="./ss/9/5-4.jpeg" alt="Screenshot Latihan 2 halaman Favorit kosong setelah semua resep dihapus">
                     </div>
                 </div>
             </section>
@@ -1916,8 +1915,8 @@ IconButton(
 ),</code></pre>
                     </div>
                     <div class="img-placeholder">
-                        <img src="./ss/9/latihan3-1.png" alt="Screenshot Latihan 3 favorit lama Dimasak 0 kali">
-                        <img src="./ss/9/latihan3-2.png" alt="Screenshot Latihan 3 setelah tombol Sudah dimasak">
+                        <img src="./ss/9/6-1.jpeg" alt="Screenshot Latihan 3 favorit lama Dimasak 0 kali">
+                        <img src="./ss/9/6-2.jpeg" alt="Screenshot Latihan 3 setelah tombol Sudah dimasak">
                     </div>
                 </div>
 
@@ -1942,9 +1941,6 @@ IconButton(
 
 // Pada test migrasi, tambahkan setelah expect(all.single.note, ''):
 //   expect(all.single.cookedCount, 0); // kolom versi 3 berisi DEFAULT</code></pre>
-                    </div>
-                    <div class="img-placeholder">
-                        <img src="./ss/9/latihan3-3.png" alt="Screenshot Latihan 3 output flutter test">
                     </div>
                 </div>
             </section>
